@@ -188,7 +188,8 @@ and columns to create an empty table (it is created after the paragraph you righ
 that paragraph becomes the table).
 
 - **Tab** / **Shift+Tab**: move to the next / previous cell (the text in that cell is selected). Pressing Tab in the last cell adds a row.
-- **Enter**: moves to the cell below (in the last row, moves to the paragraph after the table).
+- **Enter**: moves to the cell below (in the last row, moves to the paragraph after the table; in a table inside a
+  list item, adds the next item).
 - **Shift+Enter**: inserts a line break inside the cell (saved as `<br>`).
 - **Up** / **Down**: in a cell with several lines, moves between the lines. On the top / bottom line, moves to the cell
   above / below (in the first / last row of the table, moves to the paragraph before / after the table). When you
