@@ -6,6 +6,8 @@
 
 日本語 | [英語](README.md)
 
+> **VS Code でも使えます：** 同じエディタを、VS Code（1.90 以降）用の [mdevc](https://marketplace.visualstudio.com/items?itemName=mde-tools.mdevc) として公開しています。
+
 ![GitHubスタイルで文書を編集している mdevs の画面。アウトライン・表・貼り付けた画像・右クリックのメニュー](images/readme/editor-screen-gh-style_JPN.png)
 
 ## mdevs の特長
@@ -181,6 +183,12 @@ Visual Studio の「ツール」→「オプション」→「mdevs」→「Disp
 「言語」は、編集画面・お知らせ・ダイアログ・ヘルプに使います。オプションの画面自体は Visual Studio が表示するので、
 項目名は英語と日本語を並べて書いてあります。配色（明るい・暗い）は、Visual Studio の配色に合わせて自動で
 切り替わります。
+
+## VS Code 版の mdevc
+
+VS Code も使っている方は、[mdevc](https://marketplace.visualstudio.com/items?itemName=mde-tools.mdevc) もお試しください。mdevs と同じ編集の仕組みで作った、VS Code（1.90 以降）用の
+Markdown エディタです。見た目・キー操作・右クリックのメニューも mdevs と同じなので、Visual Studio と VS Code の
+どちらでも、同じ使い方で同じファイルを編集できます。
 
 ## 制限事項
 

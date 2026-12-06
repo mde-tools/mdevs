@@ -6,6 +6,8 @@ preview, no switching back and forth — and the file you save is still plain Ma
 
 English | [Japanese](https://github.com/mde-tools/mdevs/blob/master/README.ja.md)
 
+> **Also available for VS Code:** [mdevc](https://marketplace.visualstudio.com/items?itemName=mde-tools.mdevc), the same editor for VS Code (1.90 or later).
+
 ![mdevs editing a Markdown document in GitHub style, with the outline, a table, a pasted image, and the context menu](https://raw.githubusercontent.com/mde-tools/mdevs/master/images/readme/editor-screen-gh-style_ENG.png)
 
 ## What makes mdevs different
@@ -180,6 +182,12 @@ Open **Tools > Options > mdevs > Display**. Changes apply immediately to all ope
 The Language setting applies to the editor screen, messages, dialogs, and the help. The options page itself is shown
 by Visual Studio, so its labels are written in both English and Japanese. Light and dark appearance follows your
 Visual Studio color theme.
+
+## mdevc for VS Code
+
+If you also use VS Code, try [mdevc](https://marketplace.visualstudio.com/items?itemName=mde-tools.mdevc) — the same WYSIWYG Markdown editor for VS Code (1.90 or later), built on
+the same editing engine as mdevs. The look, the keys, and the right-click menu are the same, so you can edit the
+same Markdown files in the same way in either Visual Studio or VS Code.
 
 ## Known limitations
 
